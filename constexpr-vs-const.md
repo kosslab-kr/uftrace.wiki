@@ -1,4 +1,4 @@
-# Inconsistent Behavior of constexpr Function between `gpp` and `clang`
+# Inconsistent Behavior of constexpr Function between `g++` and `clang`
 
 This document is written by [Minchul Kang](https://github.com/kangtegong)
 
