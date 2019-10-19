@@ -20,7 +20,7 @@ if you want to reset coverage, you can use command below:
 $ make reset-coverage
 ```
 
-**3. Test and check the generated lcov binary**
+**3. Test lcov**
 
 **4. compile test code with `-pg`option**
 ```
