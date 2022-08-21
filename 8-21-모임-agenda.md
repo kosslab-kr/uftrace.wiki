@@ -13,7 +13,7 @@ uftrace 관련 외부 사용 사례 및 다른 커뮤니티 논의
   - https://github.com/namhyung/uftrace/issues/436
   - https://github.com/namhyung/uftrace/pull/934
   - 관련 cpython 버그 리포트 https://bugs.python.org/issue38511
-- JavaScript tracing 시도 https://github.com/honggyukim/node/commit/61dc940226061dd9387c7e2b1779f2687e8c7a5c
+- JavaScript tracing 시도 https://github.com/honggyukim/node/commit/07694668717e2a1f8683b1430faf72f4d186dc9f
 - go 언어 tracing 시도 https://github.com/namhyung/uftrace/issues/557
 
 외부에 알리기 위한 노력들
