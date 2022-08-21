@@ -21,5 +21,5 @@ uftrace 관련 외부 사용 사례 및 다른 커뮤니티 논의
   - https://github.com/namhyung/uftrace/commit/d61177a4de0332a33e2dbb245b807298a00528fb
   - https://github.com/asciinema/asciicast2gif
 - 외부 커뮤니티에 uftrace 소개 또는 특정 문제를 uftrace 로 분석해서 포스팅
-- 컨퍼런스 발표 적극 장려
+- 컨퍼런스 발표
   - SOSCON 2022: https://ssdc.kr/cfp 
