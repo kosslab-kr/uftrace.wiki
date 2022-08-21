@@ -6,7 +6,8 @@ uftrace 관련 외부 사용 사례 및 다른 커뮤니티 논의
 - 텐서플로우나 파이토치에 적용
 
 다른 언어 지원
-- Rust 지원 문제 https://github.com/namhyung/uftrace/issues/1450#issuecomment-1193678544
+- Rust 지원 https://github.com/namhyung/uftrace/issues/594
+  - 현재 문제점 workaround https://github.com/namhyung/uftrace/issues/1450#issuecomment-1193678544
 - RustPython 에 wiki 추가 https://github.com/RustPython/RustPython/wiki/uftrace
 - python tracing
   - https://github.com/namhyung/uftrace/issues/436
