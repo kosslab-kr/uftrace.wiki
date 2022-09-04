@@ -1,7 +1,7 @@
 # Infer
 
 ```
- sudo apt -y install ocaml sqlite
+ sudo apt -y install build-essential opam default-jdk ocaml sqlite cmake ninja-build -y
 ```
 ```
  git clone https://github.com/facebook/infer
