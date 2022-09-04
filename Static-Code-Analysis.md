@@ -18,6 +18,7 @@
 # sparse
 
 ```
+# sudo apt -y install sparse
  sudo apt -y install clang llvm
  git clone https://git.kernel.org/pub/scm/devel/sparse/sparse.git
  cd sparse
