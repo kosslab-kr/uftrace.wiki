@@ -1,7 +1,7 @@
 # Infer
 
 ```
- sudo apt -y install build-essential opam default-jdk ocaml sqlite3 libsqlite3-dev cmake ninja-build -y
+ sudo apt -y install build-essential opam default-jdk ocaml sqlite3 libsqlite3-dev cmake ninja-build
 ```
 ```
  git clone https://github.com/facebook/infer
