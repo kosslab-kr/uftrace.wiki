@@ -1,0 +1,34 @@
+# Infer
+
+```
+ sudo apt -y install ocaml sqlite
+```
+```
+ git clone https://github.com/facebook/infer
+ cd infer
+ ./build-infer.sh clang
+ ## clang compile -> y
+ sudo make install
+```
+```
+ cd ~/uftrace
+ infer run --force-integration make
+```
+
+# sparse
+
+```
+ sudo apt -y install clang llvm
+ git clone https://git.kernel.org/pub/scm/devel/sparse/sparse.git
+ cd sparse
+ make
+ sudo make install
+```
+```
+ cd ~/uftrace
+ make C=1
+```
+
+# Shell Check
+
+- https://www.shellcheck.net/
