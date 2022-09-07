@@ -12,7 +12,9 @@
 ```
 ```
  cd ~/uftrace
- infer run --force-integration make
+ # infer run --force-integration make
+ # infer run -- make -j8
+ infer run -- make ASAN=1 -j8
 ```
 
 # sparse
