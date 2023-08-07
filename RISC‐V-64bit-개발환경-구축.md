@@ -4,7 +4,7 @@ uftrace를 RISC-V로 포팅하기 위해서는 RISC-V CPU로 동작하는 개발
 
 만약, RISC-V CPU로 동작하는 개발 보드를 구매하고자 한다면 VisionFive2 라고 하는 개발 보드를 해외 직구로 구할 수 있지만 여기서는 윈도우 컴퓨터에 RISC-V 가상 환경을 구축하는 방법을 기준으로 설명한다.
 
-해당 내용을 조금 더 깔끔하게 보고자 한다면 [RISC-V 포팅을 위한 개발 환경 셋팅.pdf](https://github.com/kosslab-kr/uftrace/files/12281531/RISC-V.pdf) PDF 파일을 다운로드 하여 봐도 된다.
+해당 내용을 조금 더 깔끔하게 보고자 한다면 [1. RISC-V 포팅을 위한 개발 환경 셋팅.pdf](https://github.com/kosslab-kr/uftrace/files/12281574/1.RISC-V.pdf) PDF 파일을 다운로드 하여 봐도 된다.
 
 ## 1. QEMU 설치       
 ### 1-1. **QEMU 다운로드 및 설치**
