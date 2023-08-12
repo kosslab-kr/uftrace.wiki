@@ -4,7 +4,7 @@
 
 따라서, 테스트가 필요하긴 하지만 문제가 없다면 패키지 설치 방식도 사용 가능하며 여기서는 항상 시도하는 시점의 최신 버전 QEMU를 설치하기 위해 소스 컴파일 방식을 진행하였다.
 
-해당 내용을 조금 더 깔끔하게 보고자 한다면 [Linux에 RISC-V 크로스 컴파일 환경 구축.pdf](https://github.com/kosslab-kr/uftrace/files/12327889/Linux.RISC-V.pdf) PDF 파일을 다운로드 하여 봐도 된다.
+해당 내용을 조금 더 깔끔하게 보고자 한다면 [Linux에서 RISC-V 크로스 컴파일 환경 구축.pdf](https://github.com/kosslab-kr/uftrace/files/12327925/Linux.RISC-V.pdf) PDF 파일을 다운로드 하여 봐도 된다.
 <br/>
 
 ## 1. RISC-V 가상 환경 실행을 위한 QEMU 설치
@@ -273,8 +273,20 @@ $ sudo yum install autoconf automake python3 libmpc-devel mpfr-devel gmp-devel g
 
 <br/>
 
+### 3-4. RISC-V 64bit Ubuntu 가상 환경의 디스크 용량 확장
+#### 3-4-1. 가상 환경의 디스크 용량을 확장해야 하는 이유
+- Preinstalled Image는 앞서 서술한 것과 같이 우분투가 미리 설치된 디스크 이미지이며, 해당 파일의 크기는 4.5G로 되어있다.
+- 해당 파일은 컴퓨터의 SSD나 하드디스크 용량과도 같은데 첫 부팅 후 apt update를 수행하게 되면 사용할 수 있는 여유 공간이 부족한 것을 확인하였고, 추후 새로운 패키지를 설치하거나 파일을 생성해야 하면 용량이 부족할 것이다.
+- 따라서, 이에 대한 해결 법은 디스크 이미지 파일의 용량을 확장하는 것이다.
 
-### 3-4. RISC-V 64bit 가상환경 실행을 위한 스크립트 파일 생성
+#### 3-4-2. 가상 환경의 디스크 용량 확장 방법
+- 다행히 `qemu-img resize [디스크 이미지 파일명] [원하는 용량]` 명령을 사용하여 간단하게 디스크 용량을 확장할 수 있다.
+    - 단, 디스크 용량 확장은 가상머신이 종료된 상태에서 해야하며 명령을 실행한 결과 성공하였으면 아래와 같이 “Image resized.” 라는 문자열이 출력된다.
+    - `ls -alh` 명령으로 파일의 크기를 확인해봐도 크기가 설정한 용량에 맞게 증가한 것을 확인할 수 있다.
+
+<br/>
+
+### 3-5. RISC-V 64bit 가상환경 실행을 위한 스크립트 파일 생성
 
 - QEMU로 RISC-V 64bit 가상 환경을 실행하기 위해 사용되는 명령어는 매우 길고 외우기 어렵기 때문에 스크립트 파일로 명령어를 미리 만들어 두어야 한다.
     - 다만, 3-3에서 압축 해제한 파일의 파일명과 `-drive if=none,file=` 이후의 파일명이 일치하는지 확인하여야 한다.
@@ -288,7 +300,7 @@ $ sudo yum install autoconf automake python3 libmpc-devel mpfr-devel gmp-devel g
 <br/>
 
 
-### 3-5. RISC-V 64bit 가상환경 실행
+### 3-6. RISC-V 64bit 가상환경 실행
 
 - 아래 명령을 사용하여 가상 환경을 실행한다.
     
@@ -335,7 +347,7 @@ $ sudo yum install autoconf automake python3 libmpc-devel mpfr-devel gmp-devel g
 <br/>
 
 
-### 3-6. ssh 를 사용하여 RISC-V 64bit 가상 환경에 접속
+### 3-7. ssh 를 사용하여 RISC-V 64bit 가상 환경에 접속
 
 - 아래 명령어를 실행해서 접속이 잘 되어야 [4. 크로스 컴파일 한 뒤 원격에서 실행하기](https://www.notion.so/4-62f61539ee6e4b4d9ec5d435e8183dff?pvs=21) 를 진행할 수 있다.
     
