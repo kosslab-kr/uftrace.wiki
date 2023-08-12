@@ -292,7 +292,7 @@ $ sudo yum install autoconf automake python3 libmpc-devel mpfr-devel gmp-devel g
     - 다만, 3-3에서 압축 해제한 파일의 파일명과 `-drive if=none,file=` 이후의 파일명이 일치하는지 확인하여야 한다.
         
         ```bash
-        $ echo "qemu-system-riscv64 -M virt -smp 2 -m 4096 -nographic -bios /usr/lib/riscv64-linux-gnu/opensbi/generic/fw_jump.elf -kernel /usr/lib/u-boot/qemu-riscv64_smode/uboot.elf -drive if=none,file=**ubuntu-22.04.3-preinstalled-server-riscv64+unmatched.img**,format=raw,id=hd0 -device virtio-blk-device,drive=hd0 -device virtio-net-device,netdev=net0 -netdev user,hostfwd=tcp:127.0.0.1:2222-:22,id=net0" >> riscv64-ubuntu-22.04.sh
+        $ echo "qemu-system-riscv64 -M virt -smp 2 -m 4096 -nographic -bios /usr/lib/riscv64-linux-gnu/opensbi/generic/fw_jump.elf -kernel /usr/lib/u-boot/qemu-riscv64_smode/uboot.elf -drive if=none,file=ubuntu-22.04.3-preinstalled-server-riscv64+unmatched.img,format=raw,id=hd0 -device virtio-blk-device,drive=hd0 -device virtio-net-device,netdev=net0 -netdev user,hostfwd=tcp:127.0.0.1:2222-:22,id=net0" >> riscv64-ubuntu-22.04.sh
         
         $ chmod +x riscv64-ubuntu-22.04.sh
         ```
