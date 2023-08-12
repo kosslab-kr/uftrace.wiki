@@ -4,7 +4,7 @@
 
 따라서, 테스트가 필요하긴 하지만 문제가 없다면 패키지 설치 방식도 사용 가능하며 여기서는 항상 시도하는 시점의 최신 버전 QEMU를 설치하기 위해 소스 컴파일 방식을 진행하였다.
 
-해당 내용을 조금 더 깔끔하게 보고자 한다면 [Linux에서 RISC-V 크로스 컴파일 환경 구축.pdf](https://github.com/kosslab-kr/uftrace/files/12327925/Linux.RISC-V.pdf) PDF 파일을 다운로드 하여 봐도 된다.
+해당 내용을 조금 더 깔끔하게 보고자 한다면 [[Linux] RISC-V 크로스 컴파일 환경 구축.pdf](https://github.com/kosslab-kr/uftrace/files/12327927/Linux.RISC-V.pdf) PDF 파일을 다운로드 하여 봐도 된다.
 <br/>
 
 ## 1. RISC-V 가상 환경 실행을 위한 QEMU 설치
