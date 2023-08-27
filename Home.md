@@ -1,3 +1,1 @@
 Welcome to the uftrace wiki!
-
-[[RISK-V]]
