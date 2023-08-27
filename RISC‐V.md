@@ -16,3 +16,5 @@
 ## 부록 3) PLT와 GOT는 무엇인가? (진행 예정)]
 
 # 4) 예상되는 RISC-V 아키텍처 포팅 작업 순서
+
+Copyright by **[gichoel](https://github.com/gichoel)**
