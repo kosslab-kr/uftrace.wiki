@@ -6,7 +6,7 @@
 <br>
 
 ## 2. mcount.S 어셈블리 코드 구현하기
-&emsp;&emsp;`mcount.S`의 mcount_return 과 `_mcount` 또는 `mcount` (이하 mcount 함수로 단어 통일) 어셈블리 코드를 구현하는 것이 목표 
+&emsp;&emsp;`mcount.S`의 mcount_return 과 `_mcount` 또는 `mcount` (이하 mcount 함수로 단어 통일) 어셈블리 코드를 구현
 
 ### 2-1. mcount 함수 구현
 - `mcount` 함수의 최종 목표는 c언어로 된 `mcount_entry` 함수가 호출되어 정상적인 인자를 받아갈 수 있어야 함
