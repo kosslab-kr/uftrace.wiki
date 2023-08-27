@@ -4,7 +4,7 @@
 ## 3. macOS에 RISC-V 포팅을 위한 개발 환경 구축 (진행중)
 
 # 2) RISC-V 포팅 진행
-## 1. RISC-V 64bit 아키텍처의 mcount-arch.h 구현
+## [1. RISC-V 64bit 아키텍처의 mcount-arch.h 구현](https://github.com/kosslab-kr/uftrace/wiki/1.-RISC%E2%80%90V-64bit-아키텍처의-mcount%E2%80%90arch.h-구현)
 ## 2. RISC-V 64bit 아키텍처의 cpuinfo.c 구현
 ## 3. RISC-V 64bit 아키텍처의 mcount.S 구현 (_mcount 함수 구현 완료, 진행중)
 ## 4. RISC-V 64bit 아키텍처의 plthook.S 구현 (진행 예정)
