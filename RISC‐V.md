@@ -1,6 +1,6 @@
 # 1) RISC-V 개발환경 구축
-## 1. Linux에 RISC-V 크로스 컴파일 환경 구축
-## 2. Windows에 RISC-V 포팅을 위한 개발 환경 구축
+## [1. Linux에 RISC-V 크로스 컴파일 환경 구축](https://github.com/kosslab-kr/uftrace/wiki/%5BLinux%5D-RISC%E2%80%90V-64bit-개발환경-구축)
+## [2. Windows에 RISC-V 포팅을 위한 개발 환경 구축](https://github.com/kosslab-kr/uftrace/wiki/%5BWindows%5D-RISC%E2%80%90V-64bit-개발환경-구축)
 ## 3. macOS에 RISC-V 포팅을 위한 개발 환경 구축 (진행중)
 
 # 2) RISC-V 포팅 진행
