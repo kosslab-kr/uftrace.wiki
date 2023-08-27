@@ -54,7 +54,7 @@
         ![image](https://github.com/kosslab-kr/uftrace/assets/2568757/3008905c-88e4-4d83-800e-f3861e20b8de)
         
 
-## 2-2. RISC-V 64bit의 cpuinfo.c 파일 구현
+### 2-2. RISC-V 64bit의 cpuinfo.c 파일 구현
 
 - RISC-V 64bit의 최종 코드
 
